@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panfleto - Saúde Para Todos</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Panfleto Digital - Saúde Para Todos</h1>
+            <p class="subtitle">Visualize, imprima ou compartilhe este panfleto</p>
+        </header>
+        
+        <main class="panfleto">
+            <!-- Frente do panfleto -->
+            <section class="frente">
+                <div class="titulo">SAÚDE PARA TODOS</div>
+                <div class="formula">Juntos por uma vida melhor!</div>
+                
+                <div class="formula">
+                    Informação + Tecnologia + Ação + Nutrição = Mais Qualidade de Vida
+                </div>
+                
+                <div class="lista-beneficios">
+                    <div class="beneficio">Palestras gratuitas sobre saúde e alimentação</div>
+                    <div class="beneficio">Aplicativos e teleconsultas para facilitar o acesso a médicos</div>
+                    <div class="beneficio">Conteúdo simples e acessível para todas as idades</div>
+                    <div class="beneficio">Voluntários prontos para ajudar na sua comunidade</div>
+                </div>
+            </section>
+            
+            <!-- Verso do panfleto -->
+            <section class="verso">
+                <div class="destaque">
+                    <h3 class="destaque-titulo"><i class="fas fa-lightbulb"></i> Você Sabia?</h3>
+                    <p>Boa comunicação e hábitos saudáveis podem prevenir até 70% das doenças crônicas!</p>
+                </div>
+                
+                <div class="destaque dica">
+                    <h3 class="destaque-titulo"><i class="fas fa-apple-alt"></i> Dica de Hoje:</h3>
+                    <p>Monte pratos coloridos! Quanto mais cores no prato, mais nutrientes no corpo.</p>
+                </div>
+                
+                <div class="divisor"></div>
+                
+                <div class="destaque participacao">
+                    <h3 class="destaque-titulo"><i class="fas fa-mobile-alt"></i> Participe!</h3>
+                    <p>Cadastre-se no programa pelo nosso app ou no posto de saúde mais próximo.</p>
+                    <p>Juntos, podemos reduzir desigualdades e levar saúde para todos.</p>
+                </div>
+
+                <!-- QR CODE AUTOMÁTICO -->
+                <div class="qr-container">
+                    <p>📱 Escaneie para acessar este panfleto online:</p>
+                    <div id="qrcode"></div>
+                </div>
+            </section>
+        </main>
+        
+        <div class="acoes">
+            <button class="btn" onclick="window.print()">
+                <i class="fas fa-print"></i> Imprimir Panfleto
+            </button>
+            
+            <button class="btn btn-download" onclick="downloadAsPDF()">
+                <i class="fas fa-download"></i> Baixar como PDF
+            </button>
+            
+            <button class="btn btn-share" onclick="shareContent()">
+                <i class="fas fa-share-alt"></i> Compartilhar
+            </button>
+        </div>
+    </div>
+
+    <!-- Bibliotecas externas -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
